@@ -1,1 +1,2 @@
-Welcome to the sameMate wiki!
+### 테스트
+### 테스트2
