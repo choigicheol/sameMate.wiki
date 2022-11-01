@@ -44,6 +44,8 @@
 
 작품들을 검색하고 나의 추천 리스트에 담을 수 있습니다.
 
+----
+
 
 * MYPAGE
 <img src="https://user-images.githubusercontent.com/85779437/198258781-0ab351d5-c41d-4d84-a9f8-8238f2350213.jpeg" width="40%">  
