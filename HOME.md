@@ -29,7 +29,7 @@
 이름과 리스트를 수정할 수 있는 MYPAGE 화면으로 간단하게 구성 되어있습니다.  
 
 * HOME  
-<img src="https://user-images.githubusercontent.com/85779437/198258766-028e2733-686e-4b70-b9c4-f2751e4aa488.jpeg" width="30%">  
+<img src="https://user-images.githubusercontent.com/85779437/198258766-028e2733-686e-4b70-b9c4-f2751e4aa488.jpeg" width="40%">  
 
 나의 추천 리스트 중 하나 이상 일치하는 유저를 추천목록에 나열 해 줍니다.  
 (n개 이상 리스트가 일치하는 유저를 볼 수 있도록 조절 기능 추가 예정)  
@@ -40,12 +40,12 @@
 
 
 * SEARCH
-<img src="https://user-images.githubusercontent.com/85779437/198258774-4b6dde50-c35b-4d7f-8895-3c5cee77a489.jpeg" width="30%">  
+<img src="https://user-images.githubusercontent.com/85779437/198258774-4b6dde50-c35b-4d7f-8895-3c5cee77a489.jpeg" width="40%">  
 
 작품들을 검색하고 나의 추천 리스트에 담을 수 있습니다.
 
 
 * MYPAGE
-<img src="https://user-images.githubusercontent.com/85779437/198258781-0ab351d5-c41d-4d84-a9f8-8238f2350213.jpeg" width="30%">  
+<img src="https://user-images.githubusercontent.com/85779437/198258781-0ab351d5-c41d-4d84-a9f8-8238f2350213.jpeg" width="40%">  
 
 회원 닉네임 수정 및 나의 추천 리스트 수정이 가능합니다.
